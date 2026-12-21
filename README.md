@@ -1,4 +1,4 @@
-# Akash K – Personal Portfolio 🚀
+# Akash K – Personal Portfolio 🚀 https://akash008k.edgeone.dev/
 
 Welcome to my personal portfolio! This website showcases my skills, projects, education, certifications, and creative interests.
 
